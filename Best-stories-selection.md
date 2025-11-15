@@ -1,3 +1,5 @@
+*Selection of best stories created by AI Storyteller*
+
 ## November 2025
 
 - [story.pdf](https://github.com/user-attachments/files/23552291/story.pdf)
