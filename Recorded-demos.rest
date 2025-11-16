@@ -1,0 +1,108 @@
+1. Story-teller
+---------------
+Purpose: Create illustrated stories from scratch
+
+Features
+~~~~~~~~
+- Controllable character description (optional image-to-text)
+- Artistic style selection
+- Preview the text- and image-prompts
+- PDF and DOCX as final result
+
+Recorded demo
+~~~~~~~~~~~~~
+https://www.youtube.com/watch?v=JFnkaEN1Ruo
+
+.. raw:: html
+
+    <iframe
+        width="100%"
+        height="800px"
+        src="https://www.youtube.com/embed/JFnkaEN1Ruo?si=kVyZjEoxLqSii3_X&rel=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+----
+
+2. Story-illustrator
+--------------------
+Purpose: Illustrate existing stories.
+
+Features
+~~~~~~~~
+- Bring your own story and have it illustrated
+- Preview the image-prompts
+- PDF and DOCX as final result
+
+Recorded demo
+~~~~~~~~~~~~~~
+https://www.youtube.com/watch?v=hVU3V1Jed4s
+
+.. raw:: html
+
+    <iframe
+        width="100%"
+        height="800px"
+        src="https://www.youtube.com/embed/hVU3V1Jed4s?si=HRxXk1EGEZzQBfYd&rel=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+
+
+3. Tool
+-------
+Purpose: Create illustrated stories from scratch
+
+Features
+~~~~~~~~
+- Python code that integrates
+- PDF and DOCX as final result
+
+Recorded demo
+~~~~~~~~~~~~~
+https://www.youtube.com/watch?v=3kF9ciBsdWU
+
+.. raw:: html
+
+    <iframe
+        width="100%"
+        height="800px"
+        src="https://www.youtube.com/embed/3kF9ciBsdWU?si=K0Gtmh_LmGTed7T7&rel=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+4. MCP
+------
+Purpose: Create illustrated stories from scratch
+
+Features
+~~~~~~~~
+- MCP service that integrates
+- PDF and DOCX as final result
+
+Recorded demo
+~~~~~~~~~~~~~
+https://www.youtube.com/watch?v=1lSeR2x0Q9M
+
+.. raw:: html
+
+    <iframe
+        width="100%"
+        height="800px"
+        src="https://www.youtube.com/embed/1lSeR2x0Q9M?si=ZyzV4fO1FItQqcE7&rel=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
